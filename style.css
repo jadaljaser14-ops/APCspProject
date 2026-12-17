@@ -1,0 +1,39 @@
+@charset "utf-8";
+
+h1 {
+  text-decoration: underline wavy 5px salmon;
+  color: crimson;
+}
+
+body {
+  background-color: aqua;
+}
+
+img {
+  border-radius: 50%;
+}
+
+/* Navbar */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #f1f1f1;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/* Change the link and background color on hover */
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
